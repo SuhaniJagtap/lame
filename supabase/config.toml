@@ -1,0 +1,9 @@
+project_id = "srkvgkxqkkbexuolysqn"
+
+[functions.generate-recommendations]
+verify_jwt = false
+
+[functions.compliance-expiry-check]
+verify_jwt = false
+[functions.get-document-url]
+verify_jwt = false
