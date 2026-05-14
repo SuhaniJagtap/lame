@@ -1,0 +1,1 @@
+import{K as t}from"./index-Wm-edv9O.js";async function o(e,r){const{data:s,error:a}=await t.rpc(e,r);return{data:s??null,error:a?{message:a.message??"RPC failed",code:a.code,details:a.details,hint:a.hint}:null}}export{o as r};
